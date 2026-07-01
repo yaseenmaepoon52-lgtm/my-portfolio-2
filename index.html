@@ -1,173 +1,24 @@
 <!DOCTYPE html>
-<html lang="th">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio - เมธัส แม่ปุน</title>
-    <style>
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
+<html>
+    <head>
+        <title>My Profolio</title>
+        <style>
+            body {
+                background-color #f0f8ff;
+                font-family: 'Arial' , sans-serif;
+                text-align: center;
+                color: #33
+                }
+        </style>
+    </head>
+    <body>
+        <h1>สวัสดีครับ ยินดีต้อนรับสู่พอร์ตของนายเมธัส</h1>
+  <img src="https://github.com/user-attachments/assets/02c0e881-5e8c-46fa-835c-55142c15e8fb" alt="Profile" Style="border-raidus: 50%"
+  <p>ชื่อ-นามสกุล : นายเมธัส แม่ปุน</p>
+  <p>ตำแหน่ง : นักศึกษาแผนกวิชาเทคโนโลยีสารสนเทศ</p>
 
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, 'Noto Sans Thai';
-            background-color: #0f172a;
-            color: #f8fafc;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-            padding: 2rem 1rem;
-        }
-
-        .portfolio-card {
-            background-color: #1e293b;
-            padding: 3rem 2rem;
-            border-radius: 20px;
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
-            text-align: center;
-            max-width: 480px;
-            width: 100%;
-            border: 1px solid #334155;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        /* ลูกเล่นตอนเอาเมาส์ไปชี้ให้การ์ดลอยขึ้น */
-        .portfolio-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 25px 50px rgba(56, 189, 248, 0.1);
-        }
-
-        .profile-img {
-            width: 130px;
-            height: 130px;
-            object-fit: cover;
-            border-radius: 50%;
-            border: 4px solid #38bdf8;
-            margin-bottom: 1.5rem;
-            box-shadow: 0 0 20px rgba(56, 189, 248, 0.2);
-        }
-
-        h1 {
-            color: #ffffff;
-            font-size: 1.6rem;
-            margin-bottom: 1.5rem;
-            line-height: 1.4;
-        }
-
-        h1 span {
-            color: #38bdf8;
-            display: block;
-            font-size: 1.1rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            margin-bottom: 0.5rem;
-        }
-
-        .info-container {
-            margin-bottom: 2rem;
-        }
-
-        .info-text {
-            font-size: 1rem;
-            margin: 0.8rem 0;
-            color: #cbd5e1;
-            text-align: left;
-            background: #0f172a;
-            padding: 0.9rem 1.2rem;
-            border-radius: 10px;
-            border-left: 4px solid #38bdf8;
-            display: flex;
-            flex-direction: column;
-            gap: 0.2rem;
-        }
-
-        .label {
-            font-size: 0.85rem;
-            font-weight: 600;
-            color: #38bdf8;
-            text-transform: uppercase;
-        }
-
-        .value {
-            font-size: 1.05rem;
-        }
-
-        hr {
-            border: 0;
-            height: 1px;
-            background: linear-gradient(to right, transparent, #334155, transparent);
-            margin: 1.5rem 0;
-        }
-
-        h3 {
-            color: #94a3b8;
-            font-size: 1rem;
-            margin-bottom: 1rem;
-            font-weight: 600;
-            letter-spacing: 0.5px;
-        }
-
-        .contact-container {
-            display: flex;
-            flex-direction: column;
-            gap: 0.6rem;
-        }
-
-        .contact-item {
-            background: rgba(56, 189, 248, 0.05);
-            border: 1px solid rgba(56, 189, 248, 0.1);
-            padding: 0.7rem 1rem;
-            border-radius: 8px;
-            font-size: 0.9rem;
-            color: #e2e8f0;
-            text-align: left;
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-        }
-
-        .contact-item strong {
-            color: #38bdf8;
-        }
-    </style>
-</head>
-<body>
-
-    <div class="portfolio-card">
-        <!-- รูปภาพโปรไฟล์ -->
-        <img src="https://github.com/user-attachments/assets/02c0e881-5e8c-46fa-835c-55142c15e8fb" alt="Profile" class="profile-img">
-        
-        <!-- หัวข้อ -->
-        <h1><span>Welcome to my portfolio</span>สวัสดีครับ ยินดีต้อนรับครับ</h1>
-        
-        <!-- รายละเอียดส่วนตัว -->
-        <div class="info-container">
-            <div class="info-text">
-                <span class="label">ชื่อ-นามสกุล</span>
-                <span class="value">นายเมธัส แม่ปุน</span>
-            </div>
-            <div class="info-text">
-                <span class="label">ตำแหน่ง / สถานะ</span>
-                <span class="value">นักศึกษาแผนกวิชาเทคโนโลยีสารสนเทศ</span>
-            </div>
-        </div>
-
-        <hr>
-
-        <!-- ช่องทางติดต่อ -->
-        <h3>CONTACT ME</h3>
-        <div class="contact-container">
-            <div class="contact-item">
-                <span>📧</span> <strong>Email:</strong> yaseenmaepoon52@gmail.com
-            </div>
-            <div class="contact-item">
-                <span>📗</span> <strong>Line ID:</strong> tposse
-            </div>
-        </div>
-    </div>
-
-</body>
+ <hr>
+ <h3>☎️ ช่องทางติดต่อ</h3>
+    <p>📧อีเมลติดต่อ : yaseenmaepoon52@gmail.com | 📗ID Line : tposse</p>
+    </body>
 </html>
